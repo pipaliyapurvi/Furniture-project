@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+.slick-arrow {
+    display: none !important;
+}
+
+.slick-dots {
+    display: none !important;
+}
+
+
+.header-icon:hover {
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+}
+
+.prepostbutton .slick-arrow {
+    display: block !important;
+
+
+}
+
+.prepostbutton .slick-arrow:hover {
+    display: block !important;
+
+
+}
+
+.prepostbutton .slick-dots {
+    display: block !important;
+}
+
+.cart-button:hover {
+    background-color: black !important;
+    color: white;
+
+}
+
+.last-detail a:hover {
+    color: blueviolet !important;
+}
+
+.footer-detail ul li a:hover {
+    text-decoration: underline !important;
+    text-decoration-color: white !important;
+
+}
+
+@media (max-width:850px) {
+    .footer-img {
+        width: 20%;
+    }
+}
+
+@media (max-width:600px) {
+    .footer-img {
+        width: 40%;
+    }
+}
+
+.css-1delowj-MuiImageListItemBar-titleWrap {
+    padding: 0px !important;
+}
+
+@media (max-width: 353px) {
+    .btn {
+        font-size: 12px !important;
+    }
+}
+
+.submit-btn {
+    margin-top: 30px;
+    padding: 8px 25px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: rgb(0, 162, 255);
+}
